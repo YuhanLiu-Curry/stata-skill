@@ -1,10 +1,7 @@
 ---
 name: dta
-description: >-
-  Read and analyze Stata (.dta) files with pandas. Invoked when user asks to
-  read/open/view/load a .dta file, Stata dataset, or do-file data. Trigger
-  phrases: .dta, dta 文件, Stata data, read_dta, stata file, 读取dta,
-  stata数据, do file data, pyreadstat.
+description: "Only invoke when explicitly called via /dta"
+disable-model-invocation: true
 dependencies: python>=3.8, pandas>=1.5.0, pyreadstat>=1.2.0
 ---
 
